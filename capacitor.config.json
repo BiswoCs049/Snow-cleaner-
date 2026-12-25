@@ -1,0 +1,14 @@
+{
+  "appId": "com.pinehollow.plow",
+  "appName": "Pinehollow Plow",
+  "webDir": "dist",
+  "backgroundColor": "#1e2d3b",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
